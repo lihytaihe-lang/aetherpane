@@ -19,7 +19,7 @@ Transform rough pages into polished interfaces with glassmorphism, Apple-inspire
 
 ### 🎨 What is AetherPane?
 
-AetherPane is an **AI-first web UI system** that helps coding agents (Claude Code, Codex, GPT, etc.) generate premium, polished frontend pages. It's not just a component library—it's a complete design system with:
+AetherPane is an **AI-first web UI system** that helps coding agents (Claude Code, Codex, GLM, Kimi, MiniMax, etc.) generate premium, polished frontend pages. It's not just a component library—it's a complete design system with:
 
 - **AI Skill System**: Executable instructions for AI agents
 - **Interactive Playground**: Live code editor with real-time preview
@@ -29,7 +29,7 @@ AetherPane is an **AI-first web UI system** that helps coding agents (Claude Cod
 
 ### ✨ Features
 
-- 🤖 **AI-First Design**: Complete skill system for Claude Code, Codex, and other agents
+- 🤖 **AI-First Design**: Complete skill system for Claude Code, Codex, GLM, Kimi, MiniMax, and other agents
 - 🎨 **Three Themes**: Switchable Classic, Editorial, and Signal styles
 - 🎮 **Interactive Playground**: Edit HTML and see live preview
 - 📦 **Essential Components**: Tabs, Dropdown, Tooltip, Modal, Drawer, Toast
@@ -165,7 +165,7 @@ Built with React, Vite, and inspired by Apple's design language and Tahoe/Liquid
 
 ### 🎨 什么是 AetherPane？
 
-AetherPane 是一个 **AI 优先的 Web UI 系统**，帮助 AI 编码代理（Claude Code、Codex、GPT 等）生成高质量、精美的前端页面。它不仅仅是一个组件库，而是一个完整的设计系统：
+AetherPane 是一个 **AI 优先的 Web UI 系统**，帮助 AI 编码代理（Claude Code、Codex、GLM、Kimi、MiniMax 等）生成高质量、精美的前端页面。它不仅仅是一个组件库，而是一个完整的设计系统：
 
 - **AI Skill 系统**：可执行的 AI 代理指令
 - **交互式 Playground**：实时代码编辑和预览
@@ -175,7 +175,7 @@ AetherPane 是一个 **AI 优先的 Web UI 系统**，帮助 AI 编码代理（C
 
 ### ✨ 特性
 
-- 🤖 **AI 优先设计**：为 Claude Code、Codex 等 AI 代理提供完整的 skill 系统
+- 🤖 **AI 优先设计**：为 Claude Code、Codex、GLM、Kimi、MiniMax 等 AI 代理提供完整的 skill 系统
 - 🎨 **三套主题**：可切换的 Classic、Editorial、Signal 风格
 - 🎮 **交互式 Playground**：编辑 HTML 并实时预览效果
 - 📦 **基础组件**：Tabs、Dropdown、Tooltip、Modal、Drawer、Toast
