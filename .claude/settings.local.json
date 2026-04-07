@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(wc -l skills/web-ui-polish/references/*.md)",
+      "WebSearch",
+      "WebFetch(domain:www.awesomeskills.dev)",
+      "WebFetch(domain:itsjavi.com)",
+      "WebFetch(domain:liquidglass.liqueai.com)",
+      "Bash(pkill -f \"vite\")",
+      "Bash(grep -n \"var \" src/*.jsx src/*.js)",
+      "Bash(grep -n \"== \\\\|!= \" src/*.jsx src/*.js)",
+      "Bash(ls -la *.md)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
