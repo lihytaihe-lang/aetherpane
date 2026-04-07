@@ -1,2 +1,15 @@
 node_modules
 dist
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/*.log
+
+# Test results
+test-results/
+playwright-report/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
