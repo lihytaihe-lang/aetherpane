@@ -1,6 +1,45 @@
 ---
-name: aetherpane-web-ui
-description: Use this skill when the task is to design, redesign, beautify, polish, or refactor a web frontend page so it looks premium, modern, well-structured, and production-ready. Especially use it for landing pages, product showcase pages, dashboard shells, and settings pages.
+name: web-ui-polish
+version: 0.3.0
+description: Transform rough web pages into premium, polished interfaces with glassmorphism, Apple-inspired layouts, and three switchable themes
+category: design
+subcategory: ui-enhancement
+author: AetherPane Team
+license: MIT
+allowed_tools:
+  - read
+  - write
+  - bash
+  - grep
+  - glob
+supported_agents:
+  - claude-code
+  - codex
+  - glm
+  - kimi
+  - minimax
+  - cursor
+  - windsurf
+themes:
+  - classic
+  - editorial
+  - signal
+page_types:
+  - landing
+  - showcase
+  - dashboard
+  - settings
+output_format: html+css
+requires:
+  - modern browser
+  - ES6+ support
+tags:
+  - ui
+  - design-system
+  - glassmorphism
+  - apple-inspired
+  - premium
+  - accessibility
 ---
 # Goal
 Turn rough or ugly web pages into polished, premium interfaces with strong structure, spacing, typography, restrained motion, thoughtful media usage, and selective use of glass surfaces.

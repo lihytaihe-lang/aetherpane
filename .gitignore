@@ -13,3 +13,7 @@ playwright-report/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Internal development prompt files
+PHASE2_PROMPT.md
+PHASE3_PROMPT.md

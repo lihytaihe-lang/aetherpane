@@ -19,26 +19,32 @@ Transform rough pages into polished interfaces with glassmorphism, Apple-inspire
 
 ### 🎨 What is AetherPane?
 
-AetherPane is an **AI-first web UI system** that helps coding agents (Claude Code, Codex, GLM, Kimi, MiniMax, etc.) generate premium, polished frontend pages. It's not just a component library—it's a complete design system with:
-
-- **AI Skill System**: Executable instructions for AI agents
-- **Interactive Playground**: Live code editor with real-time preview
-- **Three Premium Themes**: Classic, Editorial, and Signal
-- **Complete Components**: Tabs, Dropdown, Tooltip, Modal, Drawer, Toast, and more
-- **Design Tokens**: Visualized colors, spacing, fonts, and animations
+AetherPane is an **AI-first web UI system** that helps coding agents (Claude Code, Codex, GLM, Kimi, MiniMax, Cursor, Windsurf, etc.) generate premium, polished frontend pages. Beyond a component library, it's a complete design intelligence platform with critique, evolution tracking, multi-agent collaboration, and a reusable pattern library.
 
 ### ✨ Features
 
-- 🤖 **AI-First Design**: Complete skill system for Claude Code, Codex, GLM, Kimi, MiniMax, and other agents
-- 🎨 **Three Themes**: Switchable Classic, Editorial, and Signal styles
+**Design System**
+- 🎨 **Three Premium Themes**: Switchable Classic, Editorial, and Signal styles
 - 🎮 **Interactive Playground**: Edit HTML and see live preview
 - 📦 **Essential Components**: Tabs, Dropdown, Tooltip, Modal, Drawer, Toast
 - 📄 **Four Page Types**: Landing, Showcase, Dashboard, Settings with templates
-- 🎬 **Animation Library**: Comprehensive motion effects showcase
 - 🎯 **Design Tokens**: All design variables visualized and copyable
+
+**AI Intelligence (Phase 1 & 2)**
+- 🧠 **Design Intelligence System**: Aesthetic judgment framework with Visual Hierarchy, Breathing Space, Glass Quality, and Typography scoring
+- 🔍 **AI Design Critique**: Automated quality analysis with issue detection, severity levels, code-fix suggestions, and HTML problem annotation
+- 📊 **Evolution Tracker**: Version-by-version design improvement tracking with pattern extraction
+- 🤝 **Multi-Agent Collaboration**: Intelligent task allocation across Claude, GLM, Kimi, Cursor, Windsurf
+- 🧩 **Pattern Library**: 9 production-ready design patterns (Hero × 3, Card × 3, Layout × 3) with a composition engine
+- 🛠️ **CLI Tool**: Unified command-line interface for all capabilities
+
+**Quality**
+- 🤖 **Multi-Agent Ready**: Supports Claude Code, Codex, GLM, Kimi, MiniMax, Cursor, Windsurf
 - ♿ **Accessible**: WCAG AA compliant with keyboard navigation
 - ✅ **Tested**: Full test coverage with visual regression
 - ⚡ **Optimized**: 57.65 kB gzipped bundle size
+
+---
 
 ### 🚀 Quick Start
 
@@ -46,91 +52,177 @@ AetherPane is an **AI-first web UI system** that helps coding agents (Claude Cod
 # Install dependencies
 npm install
 
-# Start dev server
+# Start dev server (interactive playground)
 npm run dev
-
 # Open http://localhost:5173
 ```
 
-Visit these pages:
-- `/landing` - Landing page demo
-- `/playground` - Interactive code editor
-- `/components` - Component gallery
-- `/tokens` - Design tokens
-- `/animations` - Animation library
+**CLI Tools** (Phase 2):
+```bash
+# Critique your HTML design
+node skills/web-ui-polish/tools/cli.cjs critique your-page.html
 
-### 📚 Documentation
+# Browse and compose patterns
+node skills/web-ui-polish/patterns/compose.cjs list
+node skills/web-ui-polish/patterns/compose.cjs build --hero hero-centered-cta --theme classic --output landing.html
 
-- [Getting Started](./docs/index.md)
-- [Component Catalog](./docs/component-catalog.md)
-- [Design Language](./docs/design-language.md)
-- [For AI Agents](./AGENTS.md)
-- [Quick Reference](./docs/quick-reference.md)
+# Track design evolution
+node skills/web-ui-polish/evolution/tracker.cjs init my-project
+node skills/web-ui-polish/evolution/tracker.cjs save my-project v1 "Initial version" --file landing.html
+node skills/web-ui-polish/evolution/tracker.cjs report my-project
 
-### 🎯 Use Cases
+# Allocate tasks to the best AI agent
+node skills/web-ui-polish/collaboration/task-allocator.cjs --requirements semantic_html,copywriting
+```
 
-**For Developers**
-- Use the skill to beautify web pages with AI assistance
-- Copy components and templates for your projects
-- Learn glassmorphism and Apple-inspired design
-
-**For Designers**
-- Reference the design system and patterns
-- Explore three different theme styles
-- Study motion and layout principles
-
-**For AI Agents**
-- Execute the skill to generate premium UI code
-- Follow design rules and component recipes
-- Apply repair heuristics to improve existing pages
+---
 
 ### 🏗️ Project Structure
 
 ```
 aetherpane/
-├── skills/web-ui-polish/     # AI skill for coding agents
-│   ├── SKILL.md              # Main skill instructions
-│   └── references/           # Design rules and recipes
-├── src/                      # React demo application
-│   ├── pages/                # Demo pages
-│   ├── components.jsx        # Layout components
-│   ├── ui.jsx                # UI components
-│   └── styles.css            # Design system styles
-├── docs/                     # Documentation
-└── tests/                    # Test suite
+├── skills/web-ui-polish/          # AI skill — the core of Phase 1 & 2
+│   ├── SKILL.md                   # Skill definition (YAML front matter + instructions)
+│   ├── DESIGN_INTELLIGENCE.md     # Aesthetic judgment framework + scoring formulas
+│   ├── COLLABORATION.md           # Multi-agent collaboration protocol
+│   ├── critique/                  # AI Design Critique system
+│   │   ├── critique-engine.cjs    # 4-dimension scoring engine
+│   │   ├── report-generator.cjs   # HTML / Markdown / JSON report generation
+│   │   └── visualizer.cjs         # Annotate HTML with issue highlights
+│   ├── evolution/                 # Design Evolution Tracker
+│   │   ├── tracker.cjs            # init / save / history / report commands
+│   │   ├── diff-analyzer.cjs      # Structural diff between versions
+│   │   └── pattern-extractor.cjs  # Extract improvement patterns from history
+│   ├── collaboration/             # Multi-Agent Optimizer
+│   │   ├── agent-profiles.json    # Capability profiles for 5 agents
+│   │   ├── task-allocator.cjs     # Score + recommend best agent for a task
+│   │   └── workflow-optimizer.cjs # Topological sort + parallel grouping
+│   ├── patterns/                  # Design Pattern Library
+│   │   ├── pattern-registry.json  # Master index
+│   │   ├── compose.cjs            # Composition engine (list / show / build)
+│   │   ├── hero-patterns/         # 3 hero patterns
+│   │   ├── card-patterns/         # 3 card patterns
+│   │   └── layout-patterns/       # 3 layout patterns
+│   ├── tools/
+│   │   └── cli.cjs                # Unified CLI (critique / track / collab / pattern)
+│   ├── scripts/                   # Validation scripts
+│   │   ├── validate-html.cjs
+│   │   ├── validate-a11y.cjs
+│   │   ├── validate-tokens.cjs
+│   │   └── design-critique.cjs
+│   ├── resources/                 # Machine-readable design rules
+│   │   ├── style-guide.json
+│   │   ├── tokens.json
+│   │   ├── theme-personalities.json
+│   │   ├── checklist.json
+│   │   └── *.md                   # Human-readable rule files
+│   ├── examples/                  # 7 golden-standard HTML examples
+│   └── learning-data/             # Directory structure for visual learning data
+├── src/                           # React demo application
+│   ├── pages/                     # Demo pages
+│   ├── styles.css                 # Design system styles
+│   └── tokens.css                 # Design tokens
+└── docs/                          # Documentation
 ```
 
-### 🧩 Components
+---
 
-**Layout & Structure**
-- Hero sections, CTA bands, Card grids
-- Dashboard shells, Settings panels
+### 🧠 Design Intelligence
 
-**Actions & Controls**
-- Buttons (primary, secondary)
-- Toggle switches, Tabs, Dropdown/Select
+AetherPane scores designs across 4 dimensions using executable formulas:
 
-**Feedback & Overlays**
-- Modal dialogs, Drawer panels
-- Toast notifications, Tooltip
+| Dimension | Measures |
+|-----------|---------|
+| **Visual Hierarchy Score (VHS)** | Heading contrast, focal points, CTA clarity, spacing tiers |
+| **Breathing Space Analysis (BSA)** | Section padding, text measure, gap utilities |
+| **Glass Quality Metrics (GQM)** | Blur strength, backdrop usage, layering depth |
+| **Typography Rhythm Score (TRS)** | Fluid type, line height, font token usage |
 
-**Display**
-- Metric cards, Status badges
-- Code blocks, Empty states
+Run a critique:
+```bash
+node skills/web-ui-polish/critique/critique-engine.cjs your-page.html
+```
 
-### 🎨 Design Philosophy
+Example output:
+```
+╔════════════════════════════════════��═════════╗
+║        AetherPane Design Critique            ║
+╚══════════════════════════════════════════════╝
 
-AetherPane combines:
-- **Tahoe / Liquid Glass** surface treatment
-- **Apple.com-inspired** module structure and layout rhythm
-- **Restrained transitions** and motion
-- **Strong readability** and maintainability
+File:     landing-classic.html
+Grade:    B  (production-ready)
+Overall:  8.2/10
 
-It's not:
-- ❌ Generic SaaS boilerplate
-- ❌ Flashy glassmorphism effects
-- ❌ Animation-heavy theater
-- ❌ A complete component library (use with shadcn/ui or Radix UI for complex components)
+  Visual Hierarchy     ██��███████ 10/10
+  Breathing Space      ███████░░░  7/10
+  Glass Quality        █████████░  9/10
+  Typography           ███████░░░  6.5/10
+
+Issues:
+  ⚠ [WARNING] No fluid typography (clamp()) detected
+    → Use clamp() for headings so they scale with viewport
+```
+
+---
+
+### 🧩 Pattern Library
+
+9 production-ready design patterns with variable substitution:
+
+| Category | Patterns |
+|----------|---------|
+| **Hero** | `hero-centered-cta` (9.0) · `hero-split-content` (8.8) · `hero-video-background` (8.5) |
+| **Card** | `card-feature-grid` (9.0) · `card-testimonial` (8.5) · `card-pricing-table` (8.7) |
+| **Layout** | `layout-sidebar-content` (8.8) · `layout-masonry-grid` (8.3) · `layout-bento-box` (8.6) |
+
+Compose a full page from patterns:
+```bash
+node skills/web-ui-polish/patterns/compose.cjs build \
+  --hero hero-centered-cta \
+  --theme classic \
+  --output landing.html
+```
+
+---
+
+### 🤝 Multi-Agent Collaboration
+
+Agent capability profiles are defined in `collaboration/agent-profiles.json`. The task allocator recommends the best agent for any given task:
+
+```bash
+# Find the best agent for HTML structure + accessibility work
+node skills/web-ui-polish/collaboration/task-allocator.cjs \
+  --requirements semantic_html,accessibility,complex_layouts
+
+# Output:
+# Recommended: claude-code (score: 7)
+# Ranking: claude-code (7) > cursor (5) > kimi (3) > glm (2) > windsurf (2)
+```
+
+---
+
+### 📄 For AI Agents
+
+AetherPane is designed to be used **by** AI agents. See [SKILL.md](skills/web-ui-polish/SKILL.md) for the full skill definition with YAML front matter.
+
+Supported agents:
+- **Claude Code** — Structure, layout, accessibility
+- **GLM** — Chinese content, localization, copywriting
+- **Kimi** — Visual polish, glass effects, theme application
+- **Cursor / Windsurf** — General frontend development
+
+---
+
+### 📚 Documentation
+
+- [Skill Definition](skills/web-ui-polish/SKILL.md) — How AI agents use this skill
+- [Design Intelligence](skills/web-ui-polish/DESIGN_INTELLIGENCE.md) — Scoring formulas and judgment framework
+- [Collaboration Protocol](skills/web-ui-polish/COLLABORATION.md) — Multi-agent workflow
+- [Pattern Library](skills/web-ui-polish/patterns/README.md) — Pattern usage and composition
+- [CLI Reference](skills/web-ui-polish/tools/README.md) — All CLI commands
+- [For AI Agents](./AGENTS.md) — Project guidance for coding agents
+
+---
 
 ### 🧪 Testing
 
@@ -141,23 +233,19 @@ npm run test:run
 # Build for production
 npm run build
 
-# Run accessibility checks
-npm run test:a11y:browser
+# Validate an HTML file
+node skills/web-ui-polish/scripts/validate-html.cjs path/to/page.html
+node skills/web-ui-polish/scripts/validate-a11y.cjs path/to/page.html
 
-# Run visual regression tests
-npm run test:visual
-
-# Full quality gate
-npm run qa:release
+# Run design critique
+node skills/web-ui-polish/critique/critique-engine.cjs path/to/page.html
 ```
+
+---
 
 ### 📄 License
 
-MIT License - see [LICENSE](./LICENSE) for details.
-
-### 🙏 Acknowledgments
-
-Built with React, Vite, and inspired by Apple's design language and Tahoe/Liquid Glass aesthetics.
+MIT License — see [LICENSE](./LICENSE) for details.
 
 ---
 
@@ -165,26 +253,26 @@ Built with React, Vite, and inspired by Apple's design language and Tahoe/Liquid
 
 ### 🎨 什么是 AetherPane？
 
-AetherPane 是一个 **AI 优先的 Web UI 系统**，帮助 AI 编码代理（Claude Code、Codex、GLM、Kimi、MiniMax 等）生成高质量、精美的前端页面。它不仅仅是一个组件库，而是一个完整的设计系统：
-
-- **AI Skill 系统**：可执行的 AI 代理指令
-- **交互式 Playground**：实时代码编辑和预览
-- **三套高级主题**：Classic、Editorial 和 Signal
-- **完整组件库**：Tabs、Dropdown、Tooltip、Modal、Drawer、Toast 等
-- **设计 Tokens**：可视化的颜色、间距、字体和动画
+AetherPane 是一个 **AI 优先的 Web UI 系统**，帮助 AI 编码代理（Claude Code、Codex、GLM、Kimi、MiniMax、Cursor、Windsurf 等）生成高质量、精美的前端页面。它不仅仅是一个组件库，而是一个完整的设计智能平台，包含设计评审、演化追踪、多代理协作和可复用模式库。
 
 ### ✨ 特性
 
-- 🤖 **AI 优先设计**：为 Claude Code、Codex、GLM、Kimi、MiniMax 等 AI 代理提供完整的 skill 系统
-- 🎨 **三套主题**：可切换的 Classic、Editorial、Signal 风格
+**设计系统**
+- 🎨 **三套高级主题**：可切换的 Classic、Editorial、Signal 风格
 - 🎮 **交互式 Playground**：编辑 HTML 并实时预览效果
 - 📦 **基础组件**：Tabs、Dropdown、Tooltip、Modal、Drawer、Toast
 - 📄 **四种页面类型**：Landing、Showcase、Dashboard、Settings 及模板
-- 🎬 **动画库**：完整的动效展示
 - 🎯 **设计 Tokens**：所有设计变量可视化并可复制
-- ♿ **无障碍**：符合 WCAG AA 标准，支持键盘导航
-- ✅ **完整测试**：包含视觉回归测试
-- ⚡ **性能优化**：gzip 后仅 57.65 kB
+
+**AI 智能（Phase 1 & 2）**
+- 🧠 **设计智能系统**：美学判断框架，包含视觉层次、呼吸空间、玻璃质量、排版节奏四维评分
+- 🔍 **AI 设计评审**：自动分析设计质量，给出问题位置、严重程度和代码修复建议
+- 📊 **演化追踪器**：逐版本追踪设计改进，自动提取改进模式
+- 🤝 **多代理协作优化器**：在 Claude、GLM、Kimi、Cursor、Windsurf 之间智能分配任务
+- 🧩 **设计模式库**：9 个生产就绪的设计模式（Hero × 3、Card × 3、Layout × 3）及组合引擎
+- 🛠️ **CLI 工具**：统一的命令行接口
+
+---
 
 ### 🚀 快速开始
 
@@ -192,118 +280,33 @@ AetherPane 是一个 **AI 优先的 Web UI 系统**，帮助 AI 编码代理（C
 # 安装依赖
 npm install
 
-# 启动开发服务器
+# 启动开发服务器（交互式 Playground）
 npm run dev
-
 # 打开 http://localhost:5173
 ```
 
-访问这些页面：
-- `/landing` - 落地页演示
-- `/playground` - 交互式代码编辑器
-- `/components` - 组件画廊
-- `/tokens` - 设计 Tokens
-- `/animations` - 动画库
-
-### 📚 文档
-
-- [快速开始](./docs/index.md)
-- [组件目录](./docs/component-catalog.md)
-- [设计语言](./docs/design-language.md)
-- [AI 代理指南](./AGENTS.md)
-- [快速参考](./docs/quick-reference.md)
-
-### 🎯 使用场景
-
-**开发者**
-- 使用 skill 让 AI 帮你美化网页
-- 复制组件和模板到你的项目
-- 学习玻璃态和 Apple 风格设计
-
-**设计师**
-- 参考设计系统和模式
-- 探索三种不同的主题风格
-- 学习动效和布局原则
-
-**AI 代理**
-- 执行 skill 生成高质量 UI 代码
-- 遵循设计规则和组件配方
-- 应用修复启发式改进现有页面
-
-### 🏗️ 项目结构
-
-```
-aetherpane/
-├── skills/web-ui-polish/     # AI 代理的 skill
-│   ├── SKILL.md              # 主要 skill 指令
-│   └── references/           # 设计规则和配方
-├── src/                      # React 演示应用
-│   ├── pages/                # 演示页面
-│   ├── components.jsx        # 布局组件
-│   ├── ui.jsx                # UI 组件
-│   └── styles.css            # 设计系统样式
-├── docs/                     # 文档
-└── tests/                    # 测试套件
-```
-
-### 🧩 组件
-
-**布局与结构**
-- Hero 区域、CTA 横幅、卡片网格
-- Dashboard 外壳、Settings 面板
-
-**操作与控制**
-- 按钮（主要、次要）
-- 开关、Tabs、下拉选择
-
-**反馈与浮层**
-- Modal 对话框、Drawer 抽屉
-- Toast 通知、Tooltip 提示
-
-**展示**
-- 指标卡片、状态徽章
-- 代码块、空状态
-
-### 🎨 设计理念
-
-AetherPane 结合了：
-- **Tahoe / Liquid Glass** 表面处理
-- **Apple.com 风格**的模块结构和布局节奏
-- **克制的过渡**和动效
-- **强可读性**和可维护性
-
-它不是：
-- ❌ 通用的 SaaS 模板
-- ❌ 浮夸的玻璃态特效
-- ❌ 动画过度的展示
-- ❌ 完整的组件库（复杂组件建议配合 shadcn/ui 或 Radix UI 使用）
-
-### 🧪 测试
-
+**CLI 工具**（Phase 2）：
 ```bash
-# 运行所有测试
-npm run test:run
+# 评审 HTML 设计质量
+node skills/web-ui-polish/tools/cli.cjs critique your-page.html
 
-# 生产构建
-npm run build
+# 浏览和组合设计模式
+node skills/web-ui-polish/patterns/compose.cjs list
+node skills/web-ui-polish/patterns/compose.cjs build --hero hero-centered-cta --theme classic --output landing.html
 
-# 无障碍检查
-npm run test:a11y:browser
+# 追踪设计演化
+node skills/web-ui-polish/evolution/tracker.cjs init my-project
+node skills/web-ui-polish/evolution/tracker.cjs save my-project v1 "初始版本" --file landing.html
 
-# 视觉回归测试
-npm run test:visual
-
-# 完整质量检查
-npm run qa:release
+# 为任务分配最合适的 AI 代理
+node skills/web-ui-polish/collaboration/task-allocator.cjs --requirements semantic_html,copywriting
 ```
+
+---
 
 ### 📄 许可证
 
 MIT License - 详见 [LICENSE](./LICENSE)
-
-### 🙏 致谢
-
-使用 React、Vite 构建，灵感来自 Apple 设计语言和 Tahoe/Liquid Glass 美学。
 
 ---
 

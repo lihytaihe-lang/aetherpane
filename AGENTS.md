@@ -55,7 +55,7 @@ Recommended workflow:
    - settings
    - template
    - component gallery
-3. Read the matching reference files from `skills/web-ui-polish/references/`.
+3. Read the matching reference files from `skills/web-ui-polish/resources/`.
 4. Inspect the current implementation before changing anything.
 5. Keep business logic intact while repairing:
    - section order
@@ -307,11 +307,11 @@ Why this is a good AetherPane output:
 ## Claude Code Skill Integration
 To use this project as a Claude Code skill system:
 1. Keep `skills/web-ui-polish/SKILL.md` as the main skill entry.
-2. Treat `skills/web-ui-polish/references/` as the lightweight rule library.
+2. Treat `skills/web-ui-polish/resources/` as the lightweight rule library.
 3. Use `README.md`, `AGENTS.md`, and `docs/quick-reference.md` as higher-level onboarding material.
 4. Point Claude Code to:
    - the main skill file
-   - the reference directory
+   - the resources directory
    - the preview routes for human validation
 Recommended Claude Code flow:
 1. Read `SKILL.md`.
